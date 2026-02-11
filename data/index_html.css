@@ -1,0 +1,44 @@
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+html, body { min-height: 100% } 
+body { background-color:#FFFFFF; background-image: url(images/bg.gif); background-position:top left; background-repeat:repeat; padding:0;  margin: 0; }
+.textstyle1 { text-align:center; }
+#img_6d47fbf1 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_372572cb { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_6e2ba9d9 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_606e82ec { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_5a455ad1 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_10fa1e7e { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_634a35c5 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_192b9a7 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+.textstyle2 { text-align:left; }
+.textstyle3 { font-size:32pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  }
+.textstyle4 { font-size:48pt; font-family:'Times New Roman', Times, serif; color:#FF0000;  }
+.textstyle5 { font-size:48pt; font-family:'Times New Roman', Times, serif; color:#FFFFFF;  }
+.textstyle6 { font-size:48pt; font-family:'Times New Roman', Times, serif; color:#0000FF;  }
+.textstyle7 { font-size:32pt; font-family:'Times New Roman', Times, serif; color:#FFFFFF;  }
+.textstyle8 { font-size:32pt; font-family:'Times New Roman', Times, serif; color:#F8FFCB;  }
+.textstyle9 { font-size:32pt; font-family:'Times New Roman', Times, serif; color:#FF0000;  }
+.textstyle10 { font-size:32pt; font-family:'Times New Roman', Times, serif; color:#FF00FF;  }
+#img_66e929c9 { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
+.textstyle11 { font-size:22pt; font-family:'Times New Roman', Times, serif; color:#FFFFFF;  }
+#img_44c6c9cc { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
+.textstyle12 { font-size:26pt; font-family:'Times New Roman', Times, serif; color:#FFFFFF;  }
+.textstyle13 { font-size:26pt; font-family:'Times New Roman', Times, serif; color:#FFFFFF; text-decoration:underline;  }
+.textstyle14 { text-align:right; }
+#img_46b0c69c { vertical-align: bottom; position:relative; display: inline-block; width:24%; background:none; height:auto;  }
+#img_3b77e554 { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
+#img_1f43b43a { vertical-align: bottom; position:relative; display: inline-block; width:50%; background:none; height:auto;  }
+#img_6f520955 { vertical-align: bottom; position:relative; display: inline-block; width:16%; background:none; height:auto;  }
+#img_286f15fa { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_29c31724 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_2a63c6c8 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_5263dfac { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_22f72509 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_79434e84 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_74487854 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_23467b03 { vertical-align: bottom; position:relative; display: inline-block; width:6%; background:none; height:auto;  }
+#img_6380ab8d { vertical-align: bottom; position:relative; display: inline-block; width:23%; background:none; height:auto;  }
+#img_2e184021 { vertical-align: bottom; position:relative; display: inline-block; width:50%; min-width:100%; background:none; height:auto;  }
